@@ -23,12 +23,13 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/configure-pages@v5
-      - name: Stage the font specimen
+      - name: Stage the exhibition and technical specimen
         run: |
           mkdir -p _site/fonts
-          cp specimen.html _site/index.html
+          cp index.html specimen.html _site/
+          cp -R assets _site/
           cp fonts/Al-Khatt-Al-Munfasil-Regular.{ttf,otf,woff2} _site/fonts/
-          cp paragraph-sample.png NotoSansArabic-OFL.txt _site/
+          cp alphabet-preview.png glyph-comparison.png paragraph-sample.png NotoSansArabic-OFL.txt _site/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

@@ -8,6 +8,7 @@ Al-Khatt Al-Munfasil Regular is a geometric, non-cursive Arabic font. Each lette
 
 | File | Use |
 | --- | --- |
+| [Exhibition](index.html) | Arabic introduction with interactive comparison, reading and writing |
 | [Regular TTF](fonts/Al-Khatt-Al-Munfasil-Regular.ttf) | TrueType font for applications that accept custom fonts |
 | [Regular OTF](fonts/Al-Khatt-Al-Munfasil-Regular.otf) | OpenType font with CFF outlines |
 | [Regular WOFF2](fonts/Al-Khatt-Al-Munfasil-Regular.woff2) | Compressed web font with TrueType outlines |
@@ -23,6 +24,8 @@ Al-Khatt Al-Munfasil Regular is a geometric, non-cursive Arabic font. Each lette
 Open `specimen.html` in a browser. Enter Arabic in the sample field and use the size slider to compare reading sizes. The embedded font works offline.
 
 The Arabic interface uses a subset of [Noto Sans Arabic](https://github.com/notofonts/arabic), distributed under the [SIL Open Font License](NotoSansArabic-OFL.txt).
+
+The exhibition is a static site. Run `python -m http.server 8000 --bind 127.0.0.1` from the project root and open `http://127.0.0.1:8000/`. The separate specimen holds the technical notes, Unicode chart, and previous glyph comparisons. The exhibition uses [Noto Naskh Arabic](https://github.com/notofonts/arabic) for its connected Arabic examples and editorial text. [Font license](assets/NotoNaskhArabic-OFL.txt)
 
 In an application that supports custom fonts, import the TTF or OTF through the application's font picker and select **Al-Khatt Al-Munfasil Regular**. The Arabic family name is **الخط المنفصل**.
 
@@ -76,6 +79,12 @@ Install the Playwright browsers for the engines available on your host and run t
 ```sh
 python -m playwright install chromium firefox --only-shell
 python -m tests.browser_check chromium firefox --preview alphabet-preview.png --comparison-preview glyph-comparison.png
+```
+
+With the local HTTP preview running, verify the exhibition and its links in both browsers.
+
+```sh
+python -m tests.exhibition_check http://127.0.0.1:8000/
 ```
 
 On a host with Playwright WebKit's native libraries, run `python -m playwright install webkit` and `python -m tests.browser_check webkit` for additional engine coverage.

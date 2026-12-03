@@ -139,7 +139,7 @@ footer { padding: 20px 0 30px; color: var(--faint); }
 <body>
 <main>
   <nav class="masthead" aria-label="أقسام الموقع">
-    <a href="#alphabet">الأبجدية</a><a href="#comparison">مقارنة الحروف</a><a href="#samples">نماذج للقراءة</a><a href="#try">جرّب الخط</a>
+    <a href="index.html">المعرض</a><a href="#specification">المواصفات</a><a href="#alphabet">الأبجدية</a><a href="#comparison">مقارنة الحروف</a><a href="#samples">نماذج للقراءة</a><a href="#try">جرّب الخط</a>
   </nav>
   <header class="hero">
     <h1 class="face wordmark">الخط المنفصل</h1>
@@ -150,6 +150,19 @@ footer { padding: 20px 0 30px; color: var(--faint); }
       <a href="fonts/Al-Khatt-Al-Munfasil-Regular.woff2" download>تنزيل <bdi dir="ltr">WOFF2</bdi></a>
     </div>
   </header>
+  <section id="specification" aria-labelledby="specification-heading">
+    <div class="section-heading">
+      <h2 id="specification-heading">مواصفات الخطّ الهندسي</h2>
+      <p>الإصدار ١٫٠، بوزن عادي.</p>
+    </div>
+    <ul>
+      <li>لكلّ حرف رسمٌ واحد في جميع مواضع الكلمة. تبقى الحروف منفصلة، بما فيها اللّام والألف. يُكتب النصّ بيونيكود العربي المعتاد ويُقرأ من اليمين إلى اليسار.</li>
+      <li>طول الألف واللّام ٥٢٠ وحدة، وطول الساق القصيرة ٢٦٠ وحدة. سماكة الخطّ وقطر النقطة ٨٠ وحدة، وعرض المسافة بين الكلمات ٢٤٠ وحدة.</li>
+      <li>تُثبّت علامات التشكيل فوق الحروف وتحتها دون زيادة عرضها، ويمكن أن تتراكب. يدعم الخطّ الصيغ المتكافئة التي تُكتب فيها الهمزة أو المدّة مع الحرف أو بعلامة منفصلة.</li>
+      <li>يشمل الخطّ الحروف العربية الثمانية والعشرين، والصيغ الإضافية المبيّنة أدناه، والأرقام المشرقية والغربية، وعلامات الترقيم الشائعة.</li>
+    </ul>
+    <p><a href="alphabet-preview.png" download>تنزيل لوحة الأبجدية</a> · <a href="glyph-comparison.png" download>تنزيل لوحة المقارنة</a> · <a href="https://github.com/burawi/munfasil/tree/main/tests">ملفات التحقّق</a></p>
+  </section>
   <section id="alphabet" aria-labelledby="alphabet-heading">
     <div class="section-heading">
       <h2 id="alphabet-heading">الأبجدية العربية</h2>
