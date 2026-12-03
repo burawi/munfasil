@@ -22,6 +22,8 @@ Al-Khatt Al-Munfasil Regular is a geometric, non-cursive Arabic font. Each lette
 
 Open `specimen.html` in a browser. Enter Arabic in the sample field and use the size slider to compare reading sizes. The embedded font works offline.
 
+The Arabic interface uses a subset of [Noto Sans Arabic](https://github.com/notofonts/arabic), distributed under the [SIL Open Font License](NotoSansArabic-OFL.txt).
+
 In an application that supports custom fonts, import the TTF or OTF through the application's font picker and select **Al-Khatt Al-Munfasil Regular**. The Arabic family name is **الخط المنفصل**.
 
 For a website, place the WOFF2 next to the stylesheet or adjust the source path to match your assets. Use `lang="ar"` and `dir="rtl"` on Arabic passages. HTML direction sets layout and keeps numbers and mixed-script text in their usual bidirectional order.

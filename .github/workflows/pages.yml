@@ -28,7 +28,7 @@ jobs:
           mkdir -p _site/fonts
           cp specimen.html _site/index.html
           cp fonts/Al-Khatt-Al-Munfasil-Regular.{ttf,otf,woff2} _site/fonts/
-          cp paragraph-sample.png _site/
+          cp paragraph-sample.png NotoSansArabic-OFL.txt _site/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

@@ -50,8 +50,11 @@ def check(browser, preview, comparison_preview):
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto((ROOT / "specimen.html").as_uri())
+    assert page.locator("html").get_attribute("lang") == "ar"
+    assert page.locator("html").get_attribute("dir") == "rtl"
+    assert page.locator("h1").text_content() == "الخط المنفصل"
     assert page.evaluate("document.fonts.ready.then(() => [...document.fonts].map(face => face.status))") == [
-        "loaded", "loaded"
+        "loaded", "loaded", "loaded"
     ]
     chart = page.locator("#alphabet .glyphs").first
     alphabet = "".join(chart.locator(".face").all_text_contents())
@@ -96,7 +99,7 @@ def check(browser, preview, comparison_preview):
     slider.focus()
     slider.press("Home")
     assert field.evaluate("el => getComputedStyle(el).fontSize") == "14px"
-    assert page.locator("#size-label").text_content() == "14 px"
+    assert page.locator("#size-label").text_content() == "١٤ بكسل"
     slider.press("End")
     assert field.evaluate("el => getComputedStyle(el).fontSize") == "96px"
 
