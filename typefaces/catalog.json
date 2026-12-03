@@ -1,0 +1,11 @@
+[
+  {"id":"original","name":"المنفصل — النسخة الأصلية","path":"fonts/Al-Khatt-Al-Munfasil-Regular","sample":"الحروف نفسها، بآفاق جديدة","description":"هندسة واضحة وإيقاع متماسك. النسخة التي تعرّف بأشكال الخط المنفصل الأولى، وتناسب الهويات البصرية والعناوين."},
+  {"id":"sans","name":"المنفصل العصري","path":"variants/fonts/Munfasil-Sans-Regular","sample":"البساطة في كلّ التفاصيل","description":"حروف واضحة ومساحات مفتوحة للقراءة اليومية، من واجهة هاتف إلى مقال طويل."},
+  {"id":"serif","name":"المنفصل الكلاسيكي","path":"variants/fonts/Munfasil-Serif-Regular","sample":"وفي الحروف تسكن ذاكرة الأجيال","description":"تباين بين الخطوط الرفيعة والسميكة، ونهايات تذكّر بطباعة الكتب. يلائم السرد الأدبي والاقتباسات."},
+  {"id":"play","name":"المنفصل المرح","path":"variants/fonts/Munfasil-Play-Regular","sample":"هيّا نكتشف عالمًا من الحروف!","description":"أشكال مرنة ونقاط بارزة تجعل الحروف رفيقة للحكايات المصوّرة وعناوين الأنشطة التعليمية."},
+  {"id":"typewriter","name":"المنفصل الآلي","path":"variants/fonts/Munfasil-Typewriter-Regular","sample":"من أرشيف الرسائل القديمة","description":"مساحات ثابتة للحروف وأطراف مربّعة تستحضر إيقاع الآلة الكاتبة، في المراسلات والسجلّات والنصوص الوثائقية."},
+  {"id":"handwritten","name":"المنفصل اليدوي","path":"variants/fonts/Munfasil-Handwritten-Regular","sample":"رسالة صغيرة إلى صديق بعيد","description":"ميل خفيف وتفاوت يشبه ضغط القلم على الورق، للرسائل الشخصية والمذكّرات والعبارات الحميمة."},
+  {"id":"future","name":"المنفصل المستقبلي","path":"variants/fonts/Munfasil-Future-Regular","sample":"نكتب اليوم بلغة الغد","description":"زوايا مشطوفة وفتحات هندسية عريضة، للعناوين التقنية وأغلفة الخيال العلمي."},
+  {"id":"impact","name":"المنفصل العريض","path":"variants/fonts/Munfasil-Impact-Regular","sample":"للحروف قوّة","description":"حروف سميكة ومكثّفة تبرز في الملصقات واللافتات والعناوين القصيرة."},
+  {"id":"rounded","name":"المنفصل المستدير","path":"variants/fonts/Munfasil-Rounded-Regular","sample":"أشياء صغيرة تجعل الحياة أجمل","description":"نهايات مستديرة ومنحنيات هادئة، للرسائل الودّية وأدلّة الزوّار والواجهات العائلية."}
+]

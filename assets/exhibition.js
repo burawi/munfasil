@@ -33,11 +33,31 @@ for (const study of document.querySelectorAll('[data-study]')) {
   });
 }
 
-const editor = document.querySelector('.writing-line');
-const specimen = editor.textContent;
-function selectSpecimen() {
-  if (editor.textContent !== specimen) return;
-  window.getSelection().selectAllChildren(editor);
+for (const select of document.querySelectorAll('[data-font-select]')) {
+  const scope = select.closest('[data-font-scope]');
+  select.addEventListener('change', () => {
+    scope.dataset.face = select.value;
+  });
 }
-editor.addEventListener('focus', selectSpecimen, { once: true });
-editor.addEventListener('click', selectSpecimen, { once: true });
+
+for (const editor of document.querySelectorAll('[data-editable]')) {
+  const textarea = editor instanceof HTMLTextAreaElement;
+  const specimen = textarea ? editor.value : editor.textContent;
+  function selectSpecimen() {
+    if (textarea) {
+      if (editor.value === specimen) editor.select();
+    } else if (editor.textContent === specimen) {
+      window.getSelection().selectAllChildren(editor);
+    }
+  }
+  editor.addEventListener('focus', selectSpecimen, { once: true });
+  editor.addEventListener('click', selectSpecimen, { once: true });
+}
+
+for (const comparison of document.querySelectorAll('[data-comparison]')) {
+  const input = comparison.querySelector('[data-comparison-input]');
+  const specimens = comparison.querySelectorAll('[data-comparison-output]');
+  input.addEventListener('input', () => {
+    for (const specimen of specimens) specimen.textContent = input.value;
+  });
+}

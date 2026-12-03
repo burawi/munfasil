@@ -27,6 +27,8 @@ The Arabic interface uses a subset of [Noto Sans Arabic](https://github.com/noto
 
 The exhibition is a static site. Run `python -m http.server 8000 --bind 127.0.0.1` from the project root and open `http://127.0.0.1:8000/`. The separate specimen holds the technical notes, Unicode chart, and previous glyph comparisons. The exhibition uses [Noto Naskh Arabic](https://github.com/notofonts/arabic) for its connected Arabic examples and editorial text. [Font license](assets/NotoNaskhArabic-OFL.txt)
 
+The exhibition uses the nine existing Munfasil builds directly. Edit [the exhibition’s typeface catalogue](typefaces/catalog.json) to update descriptions or specimens, then run `python -m typefaces.build` to regenerate the specimen pages, font CSS, catalogue markup, and font-only download bundle. This command reads the fonts without rebuilding them. The GitHub Pages workflow stages the individual files and collection ZIP alongside the exhibition.
+
 In an application that supports custom fonts, import the TTF or OTF through the application's font picker and select **Al-Khatt Al-Munfasil Regular**. The Arabic family name is **الخط المنفصل**.
 
 For a website, place the WOFF2 next to the stylesheet or adjust the source path to match your assets. Use `lang="ar"` and `dir="rtl"` on Arabic passages. HTML direction sets layout and keeps numbers and mixed-script text in their usual bidirectional order.
@@ -81,7 +83,7 @@ python -m playwright install chromium firefox --only-shell
 python -m tests.browser_check chromium firefox --preview alphabet-preview.png --comparison-preview glyph-comparison.png
 ```
 
-With the local HTTP preview running, verify the exhibition and its links in both browsers.
+With the local HTTP preview running, verify the exhibition, all nine specimens, and their download files in both browsers.
 
 ```sh
 python -m tests.exhibition_check http://127.0.0.1:8000/

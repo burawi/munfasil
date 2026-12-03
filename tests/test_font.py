@@ -41,8 +41,8 @@ class ShapedGlyph:
 
 
 class Font:
-    def __init__(self, extension):
-        path = FONTS / f"{STEM}.{extension}"
+    def __init__(self, extension, path=None):
+        path = path or FONTS / f"{STEM}.{extension}"
         self.sfnt = TTFont(path)
         self.cmap = self.sfnt.getBestCmap()
         self.glyphs = self.sfnt.getGlyphSet()

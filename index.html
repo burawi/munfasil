@@ -3,24 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="معرض تفاعلي عن الخط المنفصل، وتجربة في قراءة العربية وكتابتها بحروف مستقلة.">
+  <meta name="description" content="أبجدية واحدة، وأساليب لا حصر لها. تعرّف إلى الخط المنفصل وجرّب القراءة والكتابة بتسعة خطوط عربية.">
   <meta name="theme-color" content="#f4f0e6">
   <title>الخطّ المنفصل</title>
-  <link rel="preload" href="fonts/Al-Khatt-Al-Munfasil-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/exhibition.css">
-  <script src="assets/exhibition.js" defer></script>
+  <link rel="preload" href="fonts/Al-Khatt-Al-Munfasil-Regular.woff2?v=1.001" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/exhibition.css?v=collection-1">
+  <link rel="stylesheet" href="assets/typefaces.css?v=collection-1">
+  <script src="assets/exhibition.js?v=collection-1" defer></script>
 </head>
 <body>
 <main id="البداية">
   <section class="opening frame" aria-labelledby="opening-title">
+    <nav class="opening-nav" aria-label="التنقّل"><a href="#الخطوط">الخطوط</a></nav>
     <h1 id="opening-title" class="munfasil">هل استطعت قراءة <span>هذه الجملة؟</span></h1>
     <a class="continue" href="#اكتشاف">تابع القراءة</a>
   </section>
 
   <section class="revelation frame" id="اكتشاف" aria-label="ما الذي تغيّر؟">
-    <p data-reveal>لم تتعلّم لغة جديدة.</p>
+    <p class="ink" data-face="rounded" data-reveal>لم تتعلّم لغة جديدة.</p>
     <p data-reveal>ولم تتعلّم أبجدية جديدة.</p>
-    <p class="munfasil" data-reveal>كلّ ما تغيّر هو شكل الحروف.</p>
+    <p class="ink" data-face="impact" data-reveal>كلّ ما تغيّر هو شكل الحروف.</p>
   </section>
 
   <section class="convention dark" aria-labelledby="convention-title">
@@ -30,7 +32,7 @@
         <p>هل اتّصال الحروف ضرورة أم عادة؟</p>
         <p>هل يمكن أن نكتب العربية بحروف مستقلة، دون أن تفقد هويّتها؟</p>
       </header>
-      <div class="position-study" data-study>
+      <div class="position-study" data-face="sans" data-study>
         <fieldset class="switch">
           <legend class="visually-hidden">طريقة عرض حرف العين</legend>
           <label><input type="radio" name="position-script" value="joined" checked><span>الكتابة المتصلة</span></label>
@@ -52,8 +54,8 @@
     <div class="frame">
       <h2 id="idea-title" class="munfasil" data-reveal>الخط المنفصل</h2>
       <div class="idea-details">
-        <p class="promise">نفس اللغة.<br>نفس الأبجدية.<br>شكل واحد لكلّ حرف.</p>
-        <p>يقترح الخط المنفصل طريقة إضافية لكتابة العربية، إلى جانب تقاليد الخط العربي. تظل اللغة كما نعرفها في إملائها ونطقها، وتظل القراءة من اليمين إلى اليسار.</p>
+        <p class="promise">أبجدية واحدة، <br>وأساليب لا حصر لها.</p>
+        <p>يقترح الخط المنفصل طريقةً لكتابة العربية إلى جانب تقاليدها المعهودة. تظلّ اللغة كما نعرفها في إملائها ونطقها، وتظلّ القراءة من اليمين إلى اليسار. وحين يستقلّ الحرف، يمكن لأشكاله أن تعبّر بطرائق شتّى.</p>
       </div>
     </div>
   </section>
@@ -65,7 +67,7 @@
     <article class="family unified" aria-labelledby="unified-title">
       <div class="family-intro">
         <h3 id="unified-title">الحروف الموحّدة</h3>
-        <p>ساق واحدة، طولها نصف الألف. يختلف الحرف بعدد النقاط وموضعها.</p>
+        <p>هل ترى الساق المشتركة؟ يختلف الحرف بعدد النقاط وموضعها، حتى حين تتغيّر هيئة الساق من خطّ إلى آخر.</p>
       </div>
       <div class="stem-study" data-study>
         <fieldset class="switch">
@@ -73,9 +75,9 @@
           <label><input type="radio" name="stem-display" value="letters" checked><span>الحروف بنقاطها</span></label>
           <label><input type="radio" name="stem-display" value="stems"><span>الساق وحدها</span></label>
         </fieldset>
-        <div class="stem-stage" data-transform>
-          <p class="unified-letters munfasil"><span>ب</span> <span>ت</span> <span>ث</span> <span>ن</span> <span>ي</span> <span>ى</span></p>
-          <p class="shared-stems munfasil"><span>ى</span> <span>ى</span> <span>ى</span> <span>ى</span> <span>ى</span> <span>ى</span></p>
+        <div class="stem-stage" data-face="play" data-transform>
+          <p class="unified-letters ink"><span>ب</span> <span>ت</span> <span>ث</span> <span>ن</span> <span>ي</span> <span>ى</span></p>
+          <p class="shared-stems ink"><span>ى</span> <span>ى</span> <span>ى</span> <span>ى</span> <span>ى</span> <span>ى</span></p>
         </div>
       </div>
     </article>
@@ -97,7 +99,7 @@
 
   <section class="possibilities" aria-labelledby="possibilities-title">
     <div class="frame possibilities-layout">
-      <div class="position-phrase munfasil" role="img" aria-label="لكلّ حرفٍ مكانه" data-reveal>
+      <div class="position-phrase ink" data-face="future" role="img" aria-label="لكلّ حرفٍ مكانه" data-reveal>
         <span aria-hidden="true">لكلّ</span> <span class="letter-arrangement" aria-hidden="true"><span>ح</span><span>ر</span><span>فٍ</span></span> <span aria-hidden="true">مكانه</span>
       </div>
       <div class="possibilities-copy">
@@ -109,17 +111,23 @@
   </section>
 
   <section class="reading frame" aria-labelledby="reading-title">
+    <aside class="archive-line" data-face="typewriter" aria-label="نموذج رسالة مؤرشفة">
+      <p class="ink">رسالة رقم <bdi dir="ltr">27</bdi> من أرشيف المدينة</p>
+      <p class="ink">وصلت في مساء الخميس.</p>
+    </aside>
     <header class="reading-heading">
       <h2 id="reading-title">اقرأ على مهل.</h2>
       <p>بدّل الخطّ وتابع قراءة النصّ نفسه.</p>
     </header>
-    <div class="reading-study" data-study>
-      <fieldset class="switch">
-        <legend class="visually-hidden">خطّ نصوص القراءة</legend>
-        <label><input type="radio" name="reading-script" value="separate" checked><span>الخطّ المنفصل</span></label>
-        <label><input type="radio" name="reading-script" value="joined"><span>الكتابة المتصلة</span></label>
-      </fieldset>
-      <div class="reading-stage" data-transform>
+    <div class="reading-study" data-font-scope>
+      <label class="face-control"><span>خطّ القراءة</span>
+        <select data-font-select>
+<!-- reading-options:start -->
+<option value="original">المنفصل — النسخة الأصلية</option><option value="sans">المنفصل العصري</option><option value="serif" selected>المنفصل الكلاسيكي</option><option value="play">المنفصل المرح</option><option value="typewriter">المنفصل الآلي</option><option value="handwritten">المنفصل اليدوي</option><option value="future">المنفصل المستقبلي</option><option value="impact">المنفصل العريض</option><option value="rounded">المنفصل المستدير</option><option value="traditional">الكتابة المتصلة</option>
+<!-- reading-options:end -->
+        </select>
+      </label>
+      <div class="reading-stage ink">
         <blockquote>كلّ نافذة بدايةٌ لقصّةٍ لم تُروَ بعد.</blockquote>
         <div class="reading-spread">
           <div class="everyday">
@@ -137,37 +145,189 @@
   </section>
 
   <section class="writing dark" aria-labelledby="writing-title">
-    <div class="frame">
+    <div class="frame" data-font-scope>
       <h2 id="writing-title">دورك الآن.</h2>
       <p id="writing-instruction">انقر على العبارة واكتب مكانها.</p>
-      <div class="writing-line munfasil" role="textbox" aria-label="النصّ القابل للتحرير" aria-describedby="writing-instruction" aria-multiline="true" contenteditable="plaintext-only" spellcheck="false">اكتب كما تكتب دائمًا.</div>
+      <label class="face-control"><span>خطّ الكتابة</span>
+        <select data-font-select>
+<!-- writing-options:start -->
+<option value="original">المنفصل — النسخة الأصلية</option><option value="sans">المنفصل العصري</option><option value="serif">المنفصل الكلاسيكي</option><option value="play">المنفصل المرح</option><option value="typewriter">المنفصل الآلي</option><option value="handwritten" selected>المنفصل اليدوي</option><option value="future">المنفصل المستقبلي</option><option value="impact">المنفصل العريض</option><option value="rounded">المنفصل المستدير</option>
+<!-- writing-options:end -->
+        </select>
+      </label>
+      <div class="writing-line ink" role="textbox" aria-label="النصّ القابل للتحرير" aria-describedby="writing-instruction" aria-multiline="true" contenteditable="plaintext-only" spellcheck="false" data-editable>أكتب إليك من مدينةٍ تتهيّأ للمساء.</div>
     </div>
   </section>
 
   <section class="vision frame" aria-labelledby="vision-title">
-    <h2 id="vision-title">الخط المنفصل ليس خطّاً واحداً، <span class="munfasil">بل أساسٌ لخطوط عديدة.</span></h2>
+    <h2 id="vision-title">تتّسع الأبجدية لأكثر من صوت.</h2>
     <div class="vision-copy">
-      <p>طريقة الكتابة تحدّد علاقة الحروف ببعضها. أمّا الخطّ المطبعي فيمنح تلك الحروف ملامحها المرئية.</p>
-      <p>هذا الخطّ الهندسي أوّل تطبيق للفكرة. ويمكن أن تنشأ عنها مستقبلًا خطوط بسماكات ونِسَب وتعبيرات فنية مختلفة، يجمعها مبدأ استقلال الحرف.</p>
+      <p>حين تستقلّ الحروف وتبسط بنيتها، تتّسع إمكانات تصميمها. يمكن للساق الواحدة أن تأخذ أثر قلم على ورقة، أو أن تستقيم كخطّ مطبوع في سجلّ.</p>
+      <p>يبقى الحرف معروفًا بنقاطه وبنيته، مهما تغيّرت سماكته أو استدارت نهايته. من هذا الأصل تنطلق تسعة خطوط، لكلّ واحد منها صوته ومجاله.</p>
+    </div>
+  </section>
+
+  <section class="collection" id="الخطوط" aria-labelledby="collection-title">
+    <div class="frame">
+      <header class="collection-heading">
+        <h2 id="collection-title">الخطوط الطباعية</h2>
+        <p>تتعدّد أشكال التعبير، وتبقى الحروف ذاتها.</p>
+      </header>
+      <div class="typeface-gallery">
+<!-- typeface-gallery:start -->
+      <article class="typeface-entry" data-face="original">
+        <p class="ink typeface-line">الحروف نفسها، بآفاق جديدة</p>
+        <div class="typeface-detail">
+          <h3>المنفصل — النسخة الأصلية</h3>
+          <p>هندسة واضحة وإيقاع متماسك. النسخة التي تعرّف بأشكال الخط المنفصل الأولى، وتناسب الهويات البصرية والعناوين.</p>
+          <div class="typeface-links">
+            <a href="typefaces/original.html" aria-label="استكشف المنفصل — النسخة الأصلية">استكشف الخطّ</a>
+            <a href="fonts/Al-Khatt-Al-Munfasil-Regular.ttf?v=1.001" download="Al-Khatt-Al-Munfasil-Regular.ttf" aria-label="تنزيل المنفصل — النسخة الأصلية بصيغة TTF">تنزيل <bdi dir="ltr">TTF</bdi></a>
+          </div>
+        </div>
+      </article>
+      <article class="typeface-entry" data-face="sans">
+        <p class="ink typeface-line">البساطة في كلّ التفاصيل</p>
+        <div class="typeface-detail">
+          <h3>المنفصل العصري</h3>
+          <p>حروف واضحة ومساحات مفتوحة للقراءة اليومية، من واجهة هاتف إلى مقال طويل.</p>
+          <div class="typeface-links">
+            <a href="typefaces/sans.html" aria-label="استكشف المنفصل العصري">استكشف الخطّ</a>
+            <a href="variants/fonts/Munfasil-Sans-Regular.ttf?v=1.001" download="Munfasil-Sans-Regular.ttf" aria-label="تنزيل المنفصل العصري بصيغة TTF">تنزيل <bdi dir="ltr">TTF</bdi></a>
+          </div>
+        </div>
+      </article>
+      <article class="typeface-entry" data-face="serif">
+        <p class="ink typeface-line">وفي الحروف تسكن ذاكرة الأجيال</p>
+        <div class="typeface-detail">
+          <h3>المنفصل الكلاسيكي</h3>
+          <p>تباين بين الخطوط الرفيعة والسميكة، ونهايات تذكّر بطباعة الكتب. يلائم السرد الأدبي والاقتباسات.</p>
+          <div class="typeface-links">
+            <a href="typefaces/serif.html" aria-label="استكشف المنفصل الكلاسيكي">استكشف الخطّ</a>
+            <a href="variants/fonts/Munfasil-Serif-Regular.ttf?v=1.001" download="Munfasil-Serif-Regular.ttf" aria-label="تنزيل المنفصل الكلاسيكي بصيغة TTF">تنزيل <bdi dir="ltr">TTF</bdi></a>
+          </div>
+        </div>
+      </article>
+      <article class="typeface-entry" data-face="play">
+        <p class="ink typeface-line">هيّا نكتشف عالمًا من الحروف!</p>
+        <div class="typeface-detail">
+          <h3>المنفصل المرح</h3>
+          <p>أشكال مرنة ونقاط بارزة تجعل الحروف رفيقة للحكايات المصوّرة وعناوين الأنشطة التعليمية.</p>
+          <div class="typeface-links">
+            <a href="typefaces/play.html" aria-label="استكشف المنفصل المرح">استكشف الخطّ</a>
+            <a href="variants/fonts/Munfasil-Play-Regular.ttf?v=1.001" download="Munfasil-Play-Regular.ttf" aria-label="تنزيل المنفصل المرح بصيغة TTF">تنزيل <bdi dir="ltr">TTF</bdi></a>
+          </div>
+        </div>
+      </article>
+      <article class="typeface-entry" data-face="typewriter">
+        <p class="ink typeface-line">من أرشيف الرسائل القديمة</p>
+        <div class="typeface-detail">
+          <h3>المنفصل الآلي</h3>
+          <p>مساحات ثابتة للحروف وأطراف مربّعة تستحضر إيقاع الآلة الكاتبة، في المراسلات والسجلّات والنصوص الوثائقية.</p>
+          <div class="typeface-links">
+            <a href="typefaces/typewriter.html" aria-label="استكشف المنفصل الآلي">استكشف الخطّ</a>
+            <a href="variants/fonts/Munfasil-Typewriter-Regular.ttf?v=1.001" download="Munfasil-Typewriter-Regular.ttf" aria-label="تنزيل المنفصل الآلي بصيغة TTF">تنزيل <bdi dir="ltr">TTF</bdi></a>
+          </div>
+        </div>
+      </article>
+      <article class="typeface-entry" data-face="handwritten">
+        <p class="ink typeface-line">رسالة صغيرة إلى صديق بعيد</p>
+        <div class="typeface-detail">
+          <h3>المنفصل اليدوي</h3>
+          <p>ميل خفيف وتفاوت يشبه ضغط القلم على الورق، للرسائل الشخصية والمذكّرات والعبارات الحميمة.</p>
+          <div class="typeface-links">
+            <a href="typefaces/handwritten.html" aria-label="استكشف المنفصل اليدوي">استكشف الخطّ</a>
+            <a href="variants/fonts/Munfasil-Handwritten-Regular.ttf?v=1.001" download="Munfasil-Handwritten-Regular.ttf" aria-label="تنزيل المنفصل اليدوي بصيغة TTF">تنزيل <bdi dir="ltr">TTF</bdi></a>
+          </div>
+        </div>
+      </article>
+      <article class="typeface-entry" data-face="future">
+        <p class="ink typeface-line">نكتب اليوم بلغة الغد</p>
+        <div class="typeface-detail">
+          <h3>المنفصل المستقبلي</h3>
+          <p>زوايا مشطوفة وفتحات هندسية عريضة، للعناوين التقنية وأغلفة الخيال العلمي.</p>
+          <div class="typeface-links">
+            <a href="typefaces/future.html" aria-label="استكشف المنفصل المستقبلي">استكشف الخطّ</a>
+            <a href="variants/fonts/Munfasil-Future-Regular.ttf?v=1.001" download="Munfasil-Future-Regular.ttf" aria-label="تنزيل المنفصل المستقبلي بصيغة TTF">تنزيل <bdi dir="ltr">TTF</bdi></a>
+          </div>
+        </div>
+      </article>
+      <article class="typeface-entry" data-face="impact">
+        <p class="ink typeface-line">للحروف قوّة</p>
+        <div class="typeface-detail">
+          <h3>المنفصل العريض</h3>
+          <p>حروف سميكة ومكثّفة تبرز في الملصقات واللافتات والعناوين القصيرة.</p>
+          <div class="typeface-links">
+            <a href="typefaces/impact.html" aria-label="استكشف المنفصل العريض">استكشف الخطّ</a>
+            <a href="variants/fonts/Munfasil-Impact-Regular.ttf?v=1.001" download="Munfasil-Impact-Regular.ttf" aria-label="تنزيل المنفصل العريض بصيغة TTF">تنزيل <bdi dir="ltr">TTF</bdi></a>
+          </div>
+        </div>
+      </article>
+      <article class="typeface-entry" data-face="rounded">
+        <p class="ink typeface-line">أشياء صغيرة تجعل الحياة أجمل</p>
+        <div class="typeface-detail">
+          <h3>المنفصل المستدير</h3>
+          <p>نهايات مستديرة ومنحنيات هادئة، للرسائل الودّية وأدلّة الزوّار والواجهات العائلية.</p>
+          <div class="typeface-links">
+            <a href="typefaces/rounded.html" aria-label="استكشف المنفصل المستدير">استكشف الخطّ</a>
+            <a href="variants/fonts/Munfasil-Rounded-Regular.ttf?v=1.001" download="Munfasil-Rounded-Regular.ttf" aria-label="تنزيل المنفصل المستدير بصيغة TTF">تنزيل <bdi dir="ltr">TTF</bdi></a>
+          </div>
+        </div>
+      </article>
+<!-- typeface-gallery:end -->
+      </div>
+      <section class="typeface-comparison" aria-labelledby="comparison-title" data-comparison>
+        <div class="comparison-intro">
+          <h3 id="comparison-title">جملةٌ واحدة بتسعة أصوات</h3>
+          <p id="comparison-help">اكتب جملةً هنا واقرأها في الخطوط التسعة.</p>
+        </div>
+        <textarea class="comparison-editor ink" data-face="original" aria-label="نصّ المقارنة" aria-describedby="comparison-help" rows="2" spellcheck="false" data-editable data-comparison-input>للحروف أصواتٌ كثيرة، وللكلمات ذاكرة.</textarea>
+        <div class="typeface-comparison-table">
+<!-- typeface-comparison:start -->
+        <div class="typeface-comparison-row" data-face="original">
+          <p>المنفصل — النسخة الأصلية</p><p class="ink comparison-line" data-comparison-output>للحروف أصواتٌ كثيرة، وللكلمات ذاكرة.</p>
+        </div>
+        <div class="typeface-comparison-row" data-face="sans">
+          <p>المنفصل العصري</p><p class="ink comparison-line" data-comparison-output>للحروف أصواتٌ كثيرة، وللكلمات ذاكرة.</p>
+        </div>
+        <div class="typeface-comparison-row" data-face="serif">
+          <p>المنفصل الكلاسيكي</p><p class="ink comparison-line" data-comparison-output>للحروف أصواتٌ كثيرة، وللكلمات ذاكرة.</p>
+        </div>
+        <div class="typeface-comparison-row" data-face="play">
+          <p>المنفصل المرح</p><p class="ink comparison-line" data-comparison-output>للحروف أصواتٌ كثيرة، وللكلمات ذاكرة.</p>
+        </div>
+        <div class="typeface-comparison-row" data-face="typewriter">
+          <p>المنفصل الآلي</p><p class="ink comparison-line" data-comparison-output>للحروف أصواتٌ كثيرة، وللكلمات ذاكرة.</p>
+        </div>
+        <div class="typeface-comparison-row" data-face="handwritten">
+          <p>المنفصل اليدوي</p><p class="ink comparison-line" data-comparison-output>للحروف أصواتٌ كثيرة، وللكلمات ذاكرة.</p>
+        </div>
+        <div class="typeface-comparison-row" data-face="future">
+          <p>المنفصل المستقبلي</p><p class="ink comparison-line" data-comparison-output>للحروف أصواتٌ كثيرة، وللكلمات ذاكرة.</p>
+        </div>
+        <div class="typeface-comparison-row" data-face="impact">
+          <p>المنفصل العريض</p><p class="ink comparison-line" data-comparison-output>للحروف أصواتٌ كثيرة، وللكلمات ذاكرة.</p>
+        </div>
+        <div class="typeface-comparison-row" data-face="rounded">
+          <p>المنفصل المستدير</p><p class="ink comparison-line" data-comparison-output>للحروف أصواتٌ كثيرة، وللكلمات ذاكرة.</p>
+        </div>
+<!-- typeface-comparison:end -->
+        </div>
+      </section>
+      <p class="collection-download"><a href="typefaces/Munfasil-collection.zip" download>تحميل مجموعة الخطوط التسعة</a> <span>ملفات للتثبيت وللويب.</span></p>
     </div>
   </section>
 
   <section class="invitation dark" aria-labelledby="invitation-title">
     <div class="frame">
-      <h2 class="munfasil" id="invitation-title" data-reveal>العربية لا تحتاج إلى أبجدية جديدة، <span>بل إلى آفاق جديدة لأبجديتها.</span></h2>
+      <h2 class="ink" data-face="impact" id="invitation-title" data-reveal>العربية لا تحتاج إلى أبجدية جديدة، <span>بل إلى آفاق جديدة لأبجديتها.</span></h2>
+      <p class="closing-thought">الخط المنفصل ليس خطّاً واحداً، بل نظام كتابة تتولّد منه خطوط لا حصر لها.</p>
     </div>
   </section>
 </main>
 <footer class="dark">
   <nav class="frame resources" aria-label="روابط المشروع">
-    <details class="download">
-      <summary>تحميل الخط</summary>
-      <ul>
-        <li><a href="fonts/Al-Khatt-Al-Munfasil-Regular.ttf" download>تنزيل <bdi dir="ltr">TTF</bdi></a></li>
-        <li><a href="fonts/Al-Khatt-Al-Munfasil-Regular.otf" download>تنزيل <bdi dir="ltr">OTF</bdi></a></li>
-        <li><a href="fonts/Al-Khatt-Al-Munfasil-Regular.woff2" download>تنزيل <bdi dir="ltr">WOFF2</bdi></a></li>
-      </ul>
-    </details>
+    <a href="#الخطوط">الخطوط</a>
     <a href="https://github.com/burawi/munfasil">المشروع على <bdi lang="en">GitHub</bdi></a>
     <a href="specimen.html#specification">المواصفات</a>
     <a href="https://github.com/burawi/munfasil/issues">المساهمة في المشروع</a>

@@ -25,10 +25,12 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Stage the exhibition and technical specimen
         run: |
-          mkdir -p _site/fonts
+          mkdir -p _site/fonts _site/typefaces _site/variants/fonts
           cp index.html specimen.html _site/
           cp -R assets _site/
           cp fonts/Al-Khatt-Al-Munfasil-Regular.{ttf,otf,woff2} _site/fonts/
+          cp variants/fonts/Munfasil-*-Regular.{ttf,otf,woff2} _site/variants/fonts/
+          cp typefaces/*.html typefaces/Munfasil-collection.zip _site/typefaces/
           cp alphabet-preview.png glyph-comparison.png paragraph-sample.png NotoSansArabic-OFL.txt _site/
       - uses: actions/upload-pages-artifact@v4
         with:
